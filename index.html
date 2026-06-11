@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>지역 재생과 로컬 브랜딩 소개</title>
+    <!-- 대학생 과제 느낌의 단정한 폰트 조합 -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <style>
+        :root {
+            --main-color: #34495e;
+            --sub-color: #f4f7f6;
+            --accent-color: #2980b9;
+            --text-color: #333;
+            --border-color: #ddd;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Pretendard', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #fff;
+            word-break: keep-all;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--main-color);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Section Common */
+        section {
+            padding: 50px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: var(--main-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        /* Introduction Section */
+        .intro-box {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .intro-item {
+            flex: 1;
+            background: var(--sub-color);
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .intro-item h3 {
+            margin-bottom: 10px;
+            color: var(--accent-color);
+        }
+
+        /* Case Study Section */
+        .case-list {
+            margin-top: 20px;
+        }
+
+        .case-item {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .case-item h3 {
+            margin-bottom: 8px;
+        }
+
+        .case-tag {
+            display: inline-block;
+            font-size: 0.85rem;
+            background: #eee;
+            padding: 2px 8px;
+            border-radius: 3px;
+            margin-bottom: 10px;
+        }
+
+        /* Links Section */
+        .links-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .link-card {
+            padding: 15px;
+            background: #fff;
+            border: 1px solid var(--border-color);
+            text-decoration: none;
+            color: var(--text-color);
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+
+        .link-card:hover {
+            background: #f9f9f9;
+            border-color: var(--accent-color);
+        }
+
+        .link-card strong {
+            display: block;
+            color: var(--accent-color);
+            margin-bottom: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background: #f1f1f1;
+            padding: 30px 0;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .btn-more {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .btn-more:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .intro-box, .links-grid {
+                flex-direction: column;
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>지역 재생과 로컬 브랜딩</h1>
+            <p>우리 동네의 가치를 재발견하고 지속 가능한 성장을 고민합니다.</p>
+        </div>
+    </header>
+
+    <section id=\"concept\">
+        <div class="container">
+            <h2>지역 재생의 이해</h2>
+            <p>도시재생과 로컬 브랜딩은 쇠퇴해가는 지역에 새로운 활력을 불어넣는 중요한 과정입니다. 단순히 낡은 건물을 부수고 새로 짓는 재개발이 아니라, 그 지역만이 가진 역사와 문화를 보존하며 주민들의 삶을 개선하는 것이 핵심입니다.</p>
+            
+            <div class="intro-box">
+                <div class="intro-item">
+                    <h3>도시재생</h3>
+                    <p>인구 감소나 산업 구조의 변화로 낙후된 지역의 경제적, 사회적, 물리적 여건을 활성화시키는 전략입니다.</p>
+                </div>
+                <div class="intro-item">
+                    <h3>로컬 브랜딩</h3>
+                    <p>지역 특유의 자원을 발굴해 차별화된 정체성을 만들고, 살고 싶고 머물고 싶은 동네로 만드는 과정입니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="importance">
+        <div class="container">
+            <h2>왜 중요한가요?</h2>
+            <p>지역 재생은 지역 소멸 위기를 극복하는 대안이 됩니다. 주민 공동체가 회복되고, 청년 창업가들이 유입되면서 지역 경제의 선순환 구조가 만들어집니다. 이는 결국 도시 전체의 균형 발전과 직결되는 문제입니다.</p>
+        </div>
+    </section>
+
+    <section id="cases">
+        <div class="container">
+            <h2>주요 사례 소개</h2>
+            <div class="case-list">
+                <div class="case-item">
+                    <span class="case-tag">서울 용산구</span>
+                    <h3>해방촌 도시재생</h3>
+                    <p>남산 아래 해방촌은 도시재생 사업을 통해 낡은 계단과 골목길이 정비되었습니다. 주민 공동체 중심의 운영 모델과 청년 예술가들이 모여들며 개성 넘치는 로컬 문화를 형성한 대표적 사례입니다.</p>
+                    <a href="https://uri.seoul.go.kr/web/contents/25.do?mid=1343" target="_blank" class="btn-more">서울균형발전포털에서 보기 ></a>
+                </div>
+                <div class="case-item">
+                    <span class="case-tag">서울 구로구</span>
+                    <h3>가리봉동 정비 사례</h3>
+                    <p>과거 산업화의 상징적 장소였던 가리봉동은 노후 주거지의 인프라를 개선하고 커뮤니티 거점 공간을 확충하며 주민들의 생활 안전과 편의를 높이는 방향으로 재생이 진행되고 있습니다.</p>
+                    <a href="https://uri.seoul.go.kr/web/contents/25.do?mid=1343" target="_blank" class="btn-more">재생 현황 확인하기 ></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="links">
+        <div class="container">
+            <h2>참고 및 공식 자료</h2>
+            <p>지역 재생과 관련된 더 구체적인 정보는 아래 공식 기관 홈페이지에서 확인할 수 있습니다.</p>
+            <div class="links-grid">
+                <a href="https://uri.seoul.go.kr" target="_blank" class="link-card">
+                    <strong>서울균형발전포털</strong>
+                    서울시의 도시재생 사업 현황과 추진 계획 제공
+                </a>
+                <a href="https://designdb.com?menuno=790&bbsno=31304" target="_blank" class="link-card">
+                    <strong>행안부 로컬브랜딩 가이드</strong>
+                    생활권 단위 로컬브랜딩 전략 및 사례집 소개
+                </a>
+                <a href="https://www.krihs.re.kr/ubinBoardView.es?mid=a60101000000&ub_no=1008&ub_id=U01" target="_blank" class="link-card">
+                    <strong>국토연구원 도시사례</strong>
+                    전문 연구 기관의 국내외 도시재생 사례 데이터
+                </a>
+                <a href="https://www.mois.go.kr" target="_blank" class="link-card">
+                    <strong>행정안전부 홈페이지</strong>
+                    지역 경제 및 생활권 경쟁력 강화 정책 정보
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 지역 재생 프로젝트 소개</p>
+        </div>
+    </footer>
+
+</body>
+</html>
